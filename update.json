@@ -1,24 +1,33 @@
 {
   "schemaVersion": 1,
   "packageName": "com.fangyi.classpp",
-  "versionCode": 8,
-  "versionName": "1.0.0-beta",
+  "versionCode": 9,
+  "versionName": "1.0.0",
   "minSupportedVersionCode": 0,
-  "publishedAt": "2026-11-23",
+  "publishedAt": "2026-12-01",
   "apk": {
     "urls": [
-      "https://gitee.com/ChengFY0710/Classpp/releases/download/v1.0.0-beta/Classpp-v1.0.0-beta.apk",
-      "https://github.com/ChengFY0710/Classpp/releases/download/v1.0.0-beta/Classpp-v1.0.0-beta.apk"
+      "https://gitee.com/ChengFY0710/Classpp/releases/download/v1.0.0/Classpp-v1.0.0.apk",
+      "https://github.com/ChengFY0710/Classpp/releases/download/v1.0.0/Classpp-v1.0.0.apk"
     ],
-    "sizeBytes": 6256142,
-    "sha256": "c155eea2b51917a11e48ebf5358f417c13a31154123da3bac59310a89584614f"
+    "sizeBytes": 6688152,
+    "sha256": "6e0d4a48e77f411b95c610260591b7ac95497877622967be1e1af220db1d52f7"
   },
-  "releasePageUrl": "https://github.com/ChengFY0710/Classpp/releases/tag/v1.0.0-beta",
+  "releasePageUrl": "https://github.com/ChengFY0710/Classpp/releases/tag/v1.0.0",
   "changelog": {
-    "zh": "🎉 Classpp 1.0.0 首个 Beta 版正式发布！本版本聚焦 AI 助手的稳定性与易用性，并修复多项课程与待办问题。\n\n## ✨ 新增\n- AI 支持接入本地模型（如 Ollama），无需 API Key 即可使用\n- 新增 Opencode Go 服务商预设\n- 支持一次询问连续多天的安排，AI 查询后可批量创建待办\n- 模型设置新增上下文长度、回答长度与随机程度调节\n- 待办重复规则与课时长度新增校验，填写有误会即时提示\n\n## 🚀 优化\n- AI 思考动效更柔和，长对话不再越用越卡\n- AI 操作卡片更直观，一眼就能看出改动的是待办、分组还是标签\n- 输入框整行均可点击，提示条样式统一\n- 调整开学日期不再把最后一周的课挤出学期\n\n## 🐛 修复\n- 修复编辑课程时备注被意外清空、调课与改时长偶发错位的问题\n- 修复开学周数计算错误\n- 修复重复待办只提醒一次、日历与详情页日期不一致、逾期统计不准的问题\n- 修复 AI 回答卡在“正在思考”、重试后按钮消失、回答被截断却无提示的问题\n- 修复部分机型 AI 读图失败、部分模型“关闭思考”不生效的问题\n- 修复关闭 AI 工具后仍可能改动数据的问题，并拦截异常链接与超长输入",
-    "en": "🎉 The first beta of Classpp 1.0.0 is here! This release focuses on making the AI assistant more stable and easier to use, and fixes a number of course and todo issues.\n\n## ✨ New\n- AI supports local models (such as Ollama), so it works without an API key\n- New provider preset: Opencode Go\n- Ask about several days at once — the AI reviews consecutive days and can create todos in bulk\n- Model settings add context length, response length, and randomness controls\n- Todo recurrence rules and class duration are now validated, with an instant prompt when a value looks wrong\n\n## 🚀 Improved\n- The AI thinking animation is softer, and long conversations no longer grow laggy over time\n- AI action cards are clearer — tell at a glance whether a todo, group, or tag was changed\n- The whole input row is tappable, and hint bars share one consistent style\n- Changing the term start date no longer pushes the final week's classes out of the term\n\n## 🐛 Fixed\n- Fixed editing a course unexpectedly clearing its note, and occasional misalignment when rescheduling or changing duration\n- Fixed a wrong term-start week count\n- Fixed recurring todos reminding only once, calendar and detail-page dates mismatching, and inaccurate overdue stats\n- Fixed AI replies getting stuck on “Thinking”, the retry button disappearing after a retry, and truncated replies with no notice\n- Fixed AI image reading failing on some devices, and “Disable thinking” not taking effect on some models\n- Fixed data still being changeable after AI tools were turned off; abnormal links and overly long input are now blocked"
+    "zh": "🎉 Classpp 1.0.0 正式发布！本次带来全新桌面小组件样式与自动同步、自动检查更新，课表与待办的动效更顺滑，并修复部分界面细节问题。\n\n## ✨ 新增\n- 桌面小组件支持三种样式，可自适应不同尺寸，今日无课时自动预告明日课程\n- 个性化新增「通用」分组，可设置默认首页，冷启动直达常用页面\n- 待办页支持下拉同步，带松手提示与同步中动效，启动时自动同步并自动检查更新\n- 课表新增「明快清新」风格，空态与导入入口重新设计\n- 课程详情浮层支持上滑展开、下拉回落，课程里的待办卡片可直接打开待办详情\n- 待办页记住上次选中的分组，更新日志各版本可收起或展开\n\n## 🚀 优化\n- 小组件视觉统一：标题带日历图标、文字字重更清晰、隐藏已结束课程，当前节显示下课倒计时\n- 课表与日程顶栏、设置项、AI 对话与待办完成卡片加入模糊过渡动效，展开动画改为顺滑弹簧\n- 顶栏毛玻璃与玻璃材质默认开启，模糊半径按页面调整\n- 提前提醒窗口内启动 App 会补弹错过的课程与待办通知\n- AI 模型胶囊只配置一个模型时也保持显示\n\n## 🐛 修复\n- 修复编辑课程时占用周快捷选择不高亮、默认首页菜单缺少毛玻璃的问题",
+    "en": "🎉 Classpp 1.0.0 is officially here! This release brings new home-screen widget styles, automatic sync and update checks, smoother motion across the timetable and todos, plus a few interface fixes.\n\n## ✨ New\n- Home-screen widgets come in three styles that adapt to different sizes; when there are no classes today, tomorrow's are previewed\n- A new General group in Personalization lets you set a default start page for cold launches\n- Pull down on the todo list to sync, with a release hint and syncing indicator; syncing and update checks also run at startup\n- A fresh, bright timetable style, with redesigned empty states and import entry\n- Class detail sheets support swipe-up expand and pull-down collapse; todo cards there open the todo detail directly\n- The todo list remembers your last selected group; changelog entries can be collapsed or expanded\n\n## 🚀 Improved\n- Widget visuals are more consistent: a calendar icon in the title, clearer text weights, finished classes hidden, and a countdown for the current class\n- Blur transitions on the timetable and day headers, settings rows, AI chat cards, and completed todo cards; expand animations now use a smooth spring\n- Frosted glass is on by default, with blur radii tuned per page\n- If you open the app inside a reminder window, missed class and todo notifications are delivered\n- The AI model chip stays visible when only one model is configured\n\n## 🐛 Fixed\n- Fixed the week-selection shortcut not highlighting when editing a class, and the default start page menu missing its blur"
   },
   "releases": [
+    {
+      "versionCode": 8,
+      "versionName": "1.0.0-beta",
+      "publishedAt": "2026-11-23",
+      "changelog": {
+        "zh": "🎉 Classpp 1.0.0 首个 Beta 版正式发布！本版本聚焦 AI 助手的稳定性与易用性，并修复多项课程与待办问题。\n\n## ✨ 新增\n- AI 支持接入本地模型（如 Ollama），无需 API Key 即可使用\n- 新增 Opencode Go 服务商预设\n- 支持一次询问连续多天的安排，AI 查询后可批量创建待办\n- 模型设置新增上下文长度、回答长度与随机程度调节\n- 待办重复规则与课时长度新增校验，填写有误会即时提示\n\n## 🚀 优化\n- AI 思考动效更柔和，长对话不再越用越卡\n- AI 操作卡片更直观，一眼就能看出改动的是待办、分组还是标签\n- 输入框整行均可点击，提示条样式统一\n- 调整开学日期不再把最后一周的课挤出学期\n\n## 🐛 修复\n- 修复编辑课程时备注被意外清空、调课与改时长偶发错位的问题\n- 修复开学周数计算错误\n- 修复重复待办只提醒一次、日历与详情页日期不一致、逾期统计不准的问题\n- 修复 AI 回答卡在“正在思考”、重试后按钮消失、回答被截断却无提示的问题\n- 修复部分机型 AI 读图失败、部分模型“关闭思考”不生效的问题\n- 修复关闭 AI 工具后仍可能改动数据的问题，并拦截异常链接与超长输入",
+        "en": "🎉 The first beta of Classpp 1.0.0 is here! This release focuses on making the AI assistant more stable and easier to use, and fixes a number of course and todo issues.\n\n## ✨ New\n- AI supports local models (such as Ollama), so it works without an API key\n- New provider preset: Opencode Go\n- Ask about several days at once — the AI reviews consecutive days and can create todos in bulk\n- Model settings add context length, response length, and randomness controls\n- Todo recurrence rules and class duration are now validated, with an instant prompt when a value looks wrong\n\n## 🚀 Improved\n- The AI thinking animation is softer, and long conversations no longer grow laggy over time\n- AI action cards are clearer — tell at a glance whether a todo, group, or tag was changed\n- The whole input row is tappable, and hint bars share one consistent style\n- Changing the term start date no longer pushes the final week's classes out of the term\n\n## 🐛 Fixed\n- Fixed editing a course unexpectedly clearing its note, and occasional misalignment when rescheduling or changing duration\n- Fixed a wrong term-start week count\n- Fixed recurring todos reminding only once, calendar and detail-page dates mismatching, and inaccurate overdue stats\n- Fixed AI replies getting stuck on “Thinking”, the retry button disappearing after a retry, and truncated replies with no notice\n- Fixed AI image reading failing on some devices, and “Disable thinking” not taking effect on some models\n- Fixed data still being changeable after AI tools were turned off; abnormal links and overly long input are now blocked"
+      }
+    },
     {
       "versionCode": 7,
       "versionName": "0.1.8-alpha",
